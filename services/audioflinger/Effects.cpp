@@ -171,7 +171,7 @@ status_t EffectBase::setEnabled(bool enabled, bool fromHandle)
             getCallback()->onEffectDisable(this);
         }
     }
-    if (status != NO_ERROR) {
+    if (status == NO_ERROR) {
         status = updatePolicyState();
     }
     return status;
